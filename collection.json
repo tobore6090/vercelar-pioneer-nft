@@ -1,0 +1,8 @@
+{
+  "name": "Vercelar Pioneer Badge",
+  "description": "A limited collection of 10,000 Vercelar Pioneer Badge NFTs for early verified campaign participants.",
+  "image": "ipfs://REPLACE_WITH_IMAGE_CID/vercelar-pioneer-badge.svg",
+  "external_link": "https://vercelar.xyz",
+  "seller_fee_basis_points": 0,
+  "fee_recipient": "0x0000000000000000000000000000000000000000"
+}

@@ -1,0 +1,150 @@
+<svg
+  width="500"
+  height="500"
+  viewBox="0 0 500 500"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Vercelar Pioneer Badge</title>
+  <desc id="desc">A gold Vercelar logo inside a hexagon with a spinning center emblem and Pioneer Badge Limited Edition text underneath.</desc>
+
+  <style>
+    .gold {
+      stroke: #d6a72f;
+      fill: none;
+    }
+
+    .gold-fill {
+      fill: #d6a72f;
+    }
+
+    .brand-text {
+      fill: #d6a72f;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .badge-text {
+      fill: #d6a72f;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+    }
+
+    .edition-text {
+      fill: #d6a72f;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .center-spin {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: rotateLeftRight 3.5s ease-in-out infinite;
+    }
+
+    @keyframes rotateLeftRight {
+      0% {
+        transform: rotateY(0deg);
+      }
+
+      50% {
+        transform: rotateY(180deg);
+      }
+
+      100% {
+        transform: rotateY(360deg);
+      }
+    }
+  </style>
+
+  <!-- Black NFT Background -->
+  <rect width="500" height="500" fill="#050505" />
+
+  <!-- Outer Hexagon -->
+  <polygon
+    points="250,42 400,128 400,310 250,398 100,310 100,128"
+    class="gold"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+
+  <!-- Spinning Center Badge -->
+  <g class="center-spin">
+    <!-- Center Circle -->
+    <circle
+      cx="250"
+      cy="165"
+      r="82"
+      class="gold"
+      stroke-width="6"
+    />
+
+    <!-- Inner Icon Mark -->
+    <g transform="translate(0, -10)">
+      <!-- Roof / Abstract Vercelar Mark -->
+      <path
+        d="M250 122 L290 151 L210 151 Z"
+        class="gold-fill"
+      />
+
+      <!-- Columns -->
+      <rect x="217" y="165" width="11" height="34" rx="1.5" class="gold-fill" />
+      <rect x="244.5" y="165" width="11" height="34" rx="1.5" class="gold-fill" />
+      <rect x="272" y="165" width="11" height="34" rx="1.5" class="gold-fill" />
+
+      <!-- Base -->
+      <rect x="206" y="205" width="88" height="9" rx="1.5" class="gold-fill" />
+      <rect x="196" y="218" width="108" height="8" rx="1.5" class="gold-fill" />
+    </g>
+  </g>
+
+  <!-- Brand Name Inside Hexagon -->
+  <text
+    x="250"
+    y="295"
+    text-anchor="middle"
+    class="brand-text"
+    font-size="38"
+  >
+    VERCELAR
+  </text>
+
+  <!-- Divider Line Inside Hexagon -->
+  <line
+    x1="145"
+    y1="324"
+    x2="355"
+    y2="324"
+    class="gold"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <!-- Text Under Hexagon -->
+  <text
+    x="250"
+    y="448"
+    text-anchor="middle"
+    class="badge-text"
+    font-size="22"
+  >
+    PIONEER BADGE
+  </text>
+
+  <text
+    x="250"
+    y="474"
+    text-anchor="middle"
+    class="edition-text"
+    font-size="11"
+  >
+    LIMITED EDITION
+  </text>
+</svg>
